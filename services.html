@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service directory | Open Door Wrocław</title><link rel="stylesheet" href="css/styles.css"><script>try{var s=JSON.parse(localStorage.oddAccess||"{}");if(s.z)document.documentElement.dataset.z=s.z;if(s.c)document.documentElement.dataset.c="1"}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="bar"><a class="logo" href="index.html">Open Door Wrocław</a>
+<button id="menu-btn" class="chip" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="services.html" aria-current="page">Services</a></li><li><a href="events.html">Events</a></li><li><a href="book.html">Book a place</a></li><li><a href="news.html">News</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div><div class="tools" role="group" aria-label="Display settings"><span>Text size</span><button type="button" class="chip" data-z="0" aria-pressed="true" aria-label="Normal text size">Normal</button><button type="button" class="chip" data-z="1" aria-pressed="false" aria-label="Larger text">Larger</button><button type="button" class="chip" data-z="2" aria-pressed="false" aria-label="Largest text">Largest</button><button type="button" class="chip" id="hc" aria-pressed="false">High contrast</button></div></header>
+<main id="main">
+<h1>Service directory</h1>
+<div id="filter"><label for="search">Search services</label><input id="search" type="search">
+<div class="chips" role="group" aria-label="Filter by category">
+<button class="chip" data-cat="all" aria-pressed="true">All</button>
+<button class="chip" data-cat="mental" aria-pressed="false">Mental health</button>
+<button class="chip" data-cat="physical" aria-pressed="false">Physical activity</button>
+<button class="chip" data-cat="family" aria-pressed="false">Family support</button></div>
+<p id="status" role="status"></p></div>
+<ul class="grid">
+<li class="card" data-cat="mental"><span class="tag">Mental health</span><h2><a href="svc-talking.html">Talking Therapies Drop-in</a></h2><p>Free, confidential chats with a trained listener. No appointment needed.</p><p><strong>When:</strong> Mon to Fri, 10:00 to 16:00</p><a class="btn alt" href="svc-talking.html" aria-label="View details: Talking Therapies Drop-in">View details</a></li>
+<li class="card" data-cat="mental"><span class="tag">Mental health</span><h2><a href="svc-peer.html">Peer Support Circle</a></h2><p>A friendly weekly group for people who want to talk and listen.</p><p><strong>When:</strong> Thursdays, 18:30</p><a class="btn alt" href="svc-peer.html" aria-label="View details: Peer Support Circle">View details</a></li>
+<li class="card" data-cat="physical"><span class="tag">Physical activity</span><h2><a href="svc-movement.html">Gentle Movement Classes</a></h2><p>Chair-based and low-impact exercise for all abilities.</p><p><strong>When:</strong> Tuesdays and Fridays, 10:00</p><a class="btn alt" href="svc-movement.html" aria-label="View details: Gentle Movement Classes">View details</a></li>
+<li class="card" data-cat="physical"><span class="tag">Physical activity</span><h2><a href="svc-walk.html">Park Walk and Talk</a></h2><p>An easy-paced group walk with refreshments afterwards.</p><p><strong>When:</strong> Saturdays, 09:30</p><a class="btn alt" href="svc-walk.html" aria-label="View details: Park Walk and Talk">View details</a></li>
+<li class="card" data-cat="family"><span class="tag">Family support</span><h2><a href="svc-parents.html">Parent and Baby Group</a></h2><p>Meet other parents, with a health visitor on hand for questions.</p><p><strong>When:</strong> Wednesdays, 10:30</p><a class="btn alt" href="svc-parents.html" aria-label="View details: Parent and Baby Group">View details</a></li>
+<li class="card" data-cat="family"><span class="tag">Family support</span><h2><a href="svc-advice.html">Family Advice Line</a></h2><p>Practical advice on childcare, benefits and local help.</p><p><strong>When:</strong> Mon to Fri, 09:00 to 17:00</p><a class="btn alt" href="svc-advice.html" aria-label="View details: Family Advice Line">View details</a></li>
+</ul>
+</main>
+<footer><p class="flinks"><a href="about.html">About</a><a href="about.html#accessibility">Accessibility</a><a href="contact.html">Contact</a></p><p>Open Door Wrocław: student prototype with placeholder content.</p><p>Helpline: +48 71 000 00 00. In an emergency, call 112.</p></footer>
+<script src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us | Open Door Wrocław</title><link rel="stylesheet" href="css/styles.css"><script>try{var s=JSON.parse(localStorage.oddAccess||"{}");if(s.z)document.documentElement.dataset.z=s.z;if(s.c)document.documentElement.dataset.c="1"}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="bar"><a class="logo" href="index.html">Open Door Wrocław</a>
+<button id="menu-btn" class="chip" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="events.html">Events</a></li><li><a href="book.html">Book a place</a></li><li><a href="news.html">News</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav></div><div class="tools" role="group" aria-label="Display settings"><span>Text size</span><button type="button" class="chip" data-z="0" aria-pressed="true" aria-label="Normal text size">Normal</button><button type="button" class="chip" data-z="1" aria-pressed="false" aria-label="Larger text">Larger</button><button type="button" class="chip" data-z="2" aria-pressed="false" aria-label="Largest text">Largest</button><button type="button" class="chip" id="hc" aria-pressed="false">High contrast</button></div></header>
+<main id="main">
+<h1>Contact us</h1>
+<p>Phone: <a href="tel:+48710000000">+48 71 000 00 00</a> (Mon to Fri, 09:00 to 17:00)<br>Email: <a href="mailto:hello@opendoor-wroclaw.example">hello@opendoor-wroclaw.example</a></p>
+<p><strong>In an emergency, call 112.</strong></p>
+<form data-demo novalidate>
+<label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err"><p class="err" role="alert" id="name-err"></p>
+<label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" role="alert" id="email-err"></p>
+<label for="message">Your message</label><textarea id="message" name="message" rows="5" required aria-describedby="message-err"></textarea><p class="err" role="alert" id="message-err"></p>
+<button class="btn">Send message</button></form>
+<div id="done" class="msg hidden" tabindex="-1" role="status"><h2>Message sent</h2><p>Thank you. This is a prototype, so nothing was actually sent.</p><p><a class="btn" href="index.html">Go to home</a></p></div>
+</main>
+<footer><p class="flinks"><a href="about.html">About</a><a href="about.html#accessibility">Accessibility</a><a href="contact.html">Contact</a></p><p>Open Door Wrocław: student prototype with placeholder content.</p><p>Helpline: +48 71 000 00 00. In an emergency, call 112.</p></footer>
+<script src="js/main.js"></script>
+</body></html>

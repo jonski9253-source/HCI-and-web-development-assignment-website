@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Open Door Wrocław</title><link rel="stylesheet" href="css/styles.css"><script>try{var s=JSON.parse(localStorage.oddAccess||"{}");if(s.z)document.documentElement.dataset.z=s.z;if(s.c)document.documentElement.dataset.c="1"}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="bar"><a class="logo" href="index.html">Open Door Wrocław</a>
+<button id="menu-btn" class="chip" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="events.html">Events</a></li><li><a href="book.html">Book a place</a></li><li><a href="news.html">News</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div><div class="tools" role="group" aria-label="Display settings"><span>Text size</span><button type="button" class="chip" data-z="0" aria-pressed="true" aria-label="Normal text size">Normal</button><button type="button" class="chip" data-z="1" aria-pressed="false" aria-label="Larger text">Larger</button><button type="button" class="chip" data-z="2" aria-pressed="false" aria-label="Largest text">Largest</button><button type="button" class="chip" id="hc" aria-pressed="false">High contrast</button></div></header>
+<main id="main">
+<section class="hero"><h1>Find health and wellbeing support in Wrocław</h1>
+<p>One place for local services, events and people who can help. Everyone is welcome.</p>
+<form class="search" action="services.html" role="search"><label for="q">What are you looking for?</label>
+<input id="q" name="q" type="search" placeholder="For example: walking group, parents"><button class="btn">Search services</button></form></section>
+<h2>Welcome to Open Door Wrocław</h2><p class="prose">Open Door brings local health and wellbeing services, events and support networks into one easy place. It is free to use, and everyone is welcome, whatever your age, background or confidence online. <a href="about.html">About us</a></p>
+<h2>Browse by need</h2>
+<ul class="grid">
+<li class="card" data-cat="mental"><h3><a class="stretch" href="services.html?cat=mental">Mental health</a></h3><p>Talk to someone or join a support group.</p></li>
+<li class="card" data-cat="physical"><h3><a class="stretch" href="services.html?cat=physical">Physical activity</a></h3><p>Classes and walks for every level.</p></li>
+<li class="card" data-cat="family"><h3><a class="stretch" href="services.html?cat=family">Family support</a></h3><p>Advice and groups for parents and carers.</p></li>
+</ul>
+<h2>Coming up</h2>
+<ul class="grid">
+<li class="card" data-cat="physical"><span class="tag">Physical activity</span><h3>Park Walk and Talk</h3><p><time datetime="2026-12-19T09:30">Sat 19 Dec 2026, 09:30</time><br>Park Szczytnicki, main gate</p><a class="btn alt" href="book.html?event=walk" aria-label="Book a place: Park Walk and Talk">Book a place</a></li>
+<li class="card" data-cat="physical"><span class="tag">Physical activity</span><h3>Gentle Movement Taster</h3><p><time datetime="2026-12-22T10:00">Tue 22 Dec 2026, 10:00</time><br>Community Centre, Hall 2</p><a class="btn alt" href="book.html?event=movement" aria-label="Book a place: Gentle Movement Taster">Book a place</a></li>
+<li class="card" data-cat="family"><span class="tag">Family support</span><h3>Parent and Baby Morning</h3><p><time datetime="2026-12-23T10:30">Wed 23 Dec 2026, 10:30</time><br>Central Library, Family Room</p><a class="btn alt" href="book.html?event=parents" aria-label="Book a place: Parent and Baby Morning">Book a place</a></li>
+</ul>
+<p><a class="more" href="events.html">See all events</a></p>
+<h2>News and stories</h2>
+<ul class="grid">
+<li class="card" data-cat="physical"><span class="tag">News</span><h3><a class="stretch" href="story-walking-route.html">New walking route opens</a></h3><p>A step-free loop around Park Szczytnicki is now open to everyone.</p></li>
+<li class="card" data-cat="mental"><span class="tag">News</span><h3><a class="stretch" href="story-drop-in.html">Drop-in hours extended</a></h3><p>Talking Therapies Drop-in now runs until 16:00 on weekdays.</p></li>
+<li class="card" data-cat="family"><span class="tag">Success story</span><h3><a class="stretch" href="story-parent-group.html">“I finally felt less alone”</a></h3><p>How the Parent and Baby Group helped one local family settle in.</p></li>
+</ul>
+<p><a class="more" href="news.html">See all news</a></p>
+</main>
+<footer><p class="flinks"><a href="about.html">About</a><a href="about.html#accessibility">Accessibility</a><a href="contact.html">Contact</a></p><p>Open Door Wrocław: student prototype with placeholder content.</p><p>Helpline: +48 71 000 00 00. In an emergency, call 112.</p></footer>
+<script src="js/main.js"></script>
+</body></html>

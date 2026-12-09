@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a place | Open Door Wrocław</title><link rel="stylesheet" href="css/styles.css"><script>try{var s=JSON.parse(localStorage.oddAccess||"{}");if(s.z)document.documentElement.dataset.z=s.z;if(s.c)document.documentElement.dataset.c="1"}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="bar"><a class="logo" href="index.html">Open Door Wrocław</a>
+<button id="menu-btn" class="chip" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="events.html">Events</a></li><li><a href="book.html" aria-current="page">Book a place</a></li><li><a href="news.html">News</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div><div class="tools" role="group" aria-label="Display settings"><span>Text size</span><button type="button" class="chip" data-z="0" aria-pressed="true" aria-label="Normal text size">Normal</button><button type="button" class="chip" data-z="1" aria-pressed="false" aria-label="Larger text">Larger</button><button type="button" class="chip" data-z="2" aria-pressed="false" aria-label="Largest text">Largest</button><button type="button" class="chip" id="hc" aria-pressed="false">High contrast</button></div></header>
+<main id="main">
+<h1>Book a place</h1>
+<ol class="steps" id="steps" aria-label="Booking progress"><li>1. Choose event</li><li>2. Your details</li><li>3. Check and confirm</li></ol>
+<form id="wizard" novalidate>
+<fieldset class="step on" aria-describedby="event-err"><legend><h2 tabindex="-1">Step 1 of 3: Choose an event</h2></legend>
+<label class="opt"><input type="radio" name="event" value="walk" data-when="Sat 19 Dec 2026, 09:30"><span><strong>Park Walk and Talk</strong><br>Sat 19 Dec 2026, 09:30, Park Szczytnicki, main gate</span></label>
+<label class="opt"><input type="radio" name="event" value="movement" data-when="Tue 22 Dec 2026, 10:00"><span><strong>Gentle Movement Taster</strong><br>Tue 22 Dec 2026, 10:00, Community Centre, Hall 2</span></label>
+<label class="opt"><input type="radio" name="event" value="parents" data-when="Wed 23 Dec 2026, 10:30"><span><strong>Parent and Baby Morning</strong><br>Wed 23 Dec 2026, 10:30, Central Library, Family Room</span></label>
+<label class="opt"><input type="radio" name="event" value="peer" data-when="Thu 24 Dec 2026, 18:30"><span><strong>Peer Support Circle</strong><br>Thu 24 Dec 2026, 18:30, Open Door centre, Room 1</span></label>
+<p class="err" role="alert" id="event-err"></p></fieldset>
+<fieldset class="step"><legend><h2 tabindex="-1">Step 2 of 3: Your details</h2></legend>
+<p class="remind">You are booking: <strong id="chosen-event"></strong> <button type="button" class="linkbtn" data-goto="1">Change event</button></p>
+<label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><p class="err" role="alert" id="name-err"></p>
+<label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" role="alert" id="email-err"></p>
+<label for="guests">Number of places (1 to 4)</label><input id="guests" name="guests" type="number" min="1" max="4" value="1" required aria-describedby="guests-err"><p class="err" role="alert" id="guests-err"></p>
+<label for="access">Access needs (optional)</label><textarea id="access" name="access" rows="3"></textarea></fieldset>
+<fieldset class="step"><legend><h2 tabindex="-1">Step 3 of 3: Check and confirm</h2></legend>
+<dl class="facts" id="summary"></dl><p>Check the details above. This is a prototype, so nothing is sent.</p></fieldset>
+<div class="actions"><button type="button" class="btn alt hidden" id="back">Back</button><button class="btn" id="next">Continue</button></div>
+</form>
+<div id="done" class="msg hidden" tabindex="-1" role="status"><h2>You are booked in</h2><p>Your place is saved for <strong id="d-event"></strong>, booked by <span id="d-name"></span>. This is a prototype, so no email is sent.</p><p><a class="btn" href="events.html">Back to events</a> <a class="btn alt" href="index.html">Go to home</a></p></div>
+</main>
+<footer><p class="flinks"><a href="about.html">About</a><a href="about.html#accessibility">Accessibility</a><a href="contact.html">Contact</a></p><p>Open Door Wrocław: student prototype with placeholder content.</p><p>Helpline: +48 71 000 00 00. In an emergency, call 112.</p></footer>
+<script src="js/main.js"></script>
+</body></html>
